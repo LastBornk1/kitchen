@@ -1,0 +1,469 @@
+header .lay1{
+    height: 50vh;
+    width: 100%;
+    
+  
+}
+ header img{
+
+    height: 100vh;
+    width: 100%;
+    object-fit: cover;
+    }
+
+    .querry1{
+        position: absolute;
+        top: 10px;
+        left: 0;
+        width: 100%;
+    }
+.feane{
+    font-size: x-large;
+    margin-left: 50px;
+    margin-top: 10px;
+    color: white;
+}
+.media-querry{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+ .center{
+    display: flex;
+    justify-content: space-between;
+    width: 30%;
+    color: white;
+
+}
+.right-side{
+    display: flex;
+    justify-content: space-between;
+    width: 20%;
+    margin-right: 10px;
+    color: white;
+
+}
+.btn1{
+   background: rgb(120, 120, 24);
+   color: white;
+   height: 30px;
+    width: 100px;
+    border-radius: 20px;
+
+}
+.slash{
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    font-size: x-large;
+    font-weight: bold;
+    color: white;
+}
+@media screen and (min-width: 768px) {
+    .slash{
+        display: none;
+    }
+ 
+    
+}
+
+@media screen and (max-width: 768px) {
+    .center{
+        display: none;
+    }
+    .right-side{
+        display: none;
+    }
+
+}
+layout1 */
+.layout1{
+    height: 100vh;
+    width: 100%;
+   background: lightcyan;
+
+}
+
+.fast-food{
+    margin-top: 100px;
+    margin-left: 50px;
+    font-size: x-large;
+    font-weight: bold;
+    color: white;
+}
+.text-background{
+    margin-left: 50px;
+    margin-top: 30px;
+    color: white;
+}
+.btn2{
+    margin-top: 20px;
+    background: darkgoldenrod;
+    height: 80px;
+    width: 200px;
+    border-radius: 50px;
+    border-color: darkgoldenrod;
+    border-style: solid;
+    margin-left: 50px;
+    color: white;
+
+}
+
+/* layout2 */
+header .lay2{
+    height: 0vh;
+    width: 100%;
+}
+.layout2{
+    height: 70vh;
+     width: 100%;
+     background: white;
+     margin-top: 50px;
+     display: flex;
+     flex-wrap: wrap;
+}
+.layout2 img{
+    height: 120px;
+    width:120px;
+    object-fit: cover;
+    border-radius: 70%;
+    border-style: solid;
+    border-color: yellow;
+    border-width: 5px;
+    margin-left: 10px;
+
+    
+}
+
+.layout2 button{
+    background: goldenrod;
+   color: white;
+   height: 50px;
+    width: 200px;
+    border-radius: 20px;
+    margin-left: 10px;
+    border-style: solid;
+    border-color: goldenrod;
+}
+.box1{
+    height: 50vh;
+    width: 40%;
+    color: white;
+    background-color: rgb(45, 41, 41);
+    display: flex;
+   
+    align-items: center;
+    border-radius: 10px;
+    margin-top: 20px;
+    margin-left: 50px;
+    
+}
+.box1text{
+    font-size: x-large;
+    font-weight: bold;
+    margin-left: 20px;
+}
+
+
+.box2{
+    height: 50vh;
+    width: 40%;
+    color: white;
+    background-color: rgb(45, 41, 41);
+    display: flex;
+   
+    align-items: center;
+    border-radius: 10px;
+    margin-top: 20px;
+    margin-left: 50px;
+}
+.box2text{
+    font-size: x-large;
+    font-weight: bold;
+    margin-left: 20px;
+}
+
+.our-menu{
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    font-size: x-large;
+    font-weight: bold;
+    color: black;
+}
+
+
+.fgeneral{
+   height: 30vh;
+   width: 100%;
+   background: white;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+
+.general{
+    height: 20vh;
+    width: 50%;
+    background: transparent;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.general button{
+   color: black;
+   height: 50px;
+    width: 200px;
+    border-radius: 20px;
+    border-style: solid;
+    background: white;
+    border-color: white;
+
+}
+
+
+/* flexwrap */
+.flexwrap1, .flexwrap2, .flexwrap3{
+    height:200vh;   
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    border-radius: 10px;
+    
+    
+    
+
+
+}
+.flexwrap1 img{
+    height: 200px;
+    width: 380px;
+    margin-left: 10px;
+    border-radius: 10px;
+    border-bottom-left-radius: 50px;
+    background-size: cover;
+    object-fit: cover;
+}
+.wrap1, .wrap2, .wrap3, .wrap4, .wrap5, .wrap6, .wrap7, .wrap8, .wrap9{ 
+    background: rgb(43, 43, 47);
+    margin: 10px;
+    border-radius: 10px;
+
+    
+}
+
+.wrap1text, .wrap2text, .wrap3text, .wrap4text, .wrap5text, .wrap6text, .wrap7text, .wrap8text, .wrap9text{
+    font-size: large;
+    font-weight: bold;
+    
+    margin-top: 10px;
+    margin-left: 10px;
+    color: white;
+    border-radius: 10px;
+
+}
+
+
+
+
+.view-more{
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+.view-more button{
+    background: goldenrod;
+   color: white;
+   height: 50px;
+    width: 200px;
+    border-radius: 20px;
+    margin-left: 10px;
+    border-style: solid;
+    border-color: goldenrod;
+  font-size: bold;
+}
+
+
+/* .wef{
+    font-size: x-large;
+    font-weight: bold;
+    margin-left: 50%;
+    margin-top: 50px;
+} */
+
+.imd header{
+    height: 100vh;
+    width: 100%;
+}
+
+
+/* layer3 */
+
+
+
+.layer3{
+    height: 100vh;
+    width: 100%;
+    background-color: rgb(61, 59, 74);
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.img img{
+    height: 500px;
+    width: 500px;
+    margin-left: 50px;
+}
+
+.wef{
+    font-size: x-large;
+    font-weight: bold;
+    color: white; 
+    margin-top: 20px;  
+}
+
+.lorem{
+    font-size: large;
+    color: white;
+    margin-top: 20px;
+    width: 50%;
+    
+}
+.ttext{
+    margin-left: 200px;
+
+    margin-top: 20vh;
+
+}
+
+.read-more-btn{
+    height: 50px;
+    width: 150px;
+    border-radius: 20px;
+    background: goldenrod;
+    border-color: goldenrod;
+    margin-top: 10px;
+    padding: 10px;
+}
+
+/* layer4 */
+
+.layer4{
+    height: 100vh;
+    width: 100%;
+    background: white;
+}
+
+.book{
+    font-size: xx-large;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+.form{
+    height: 50vh;
+    width: 50%;
+    display: grid;
+    margin: 10px;
+}
+input{
+    margin-bottom: 20px;
+    border-radius: 10px;
+    height: 50px;
+}
+select{
+    margin-bottom: 10px;
+    height: 30px;
+    height: 50px;
+    border-radius: 10px;
+}
+
+.book-btn{
+    height: 50px;
+    width: 150px;
+    border-radius: 20px;
+    background: goldenrod;
+    border-color: goldenrod;
+    margin-top: 100px;
+    margin-left: 10px;
+    padding: 10px;
+    color: white;
+    border-color: goldenrod;
+}
+
+.fm{
+    display: flex;
+    justify-content: space-around;
+}
+.map{
+    height: 30vh;
+    width: 50%;
+}
+
+
+.what{
+    font-size: x-large;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-left: 20px;
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.lorem2{
+    height: 50vh;
+    width: 100%;
+    background: white;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 50px;
+
+}
+.boxlorem1{
+    height: 40vh;
+    width: 40%;
+    background: rgb(45, 44, 58);
+    border-radius: 20px;
+    color: white;
+    padding: 10px;
+    
+    
+
+}
+.boxlorem2{
+    height: 40vh;
+    width: 40%;
+    background: rgb(45, 44, 58);
+    border-radius: 20px;
+    color: white;
+    padding: 10px;
+}
+
+.lorem2 img{
+    height: 200px;
+    width: 200px;
+    border-radius: 100px;
+    margin-top: 100px;
+    border-style: solid;
+}
+
+/* layer5 */
+.layer5{
+    height: 50vh;
+    width: 100%;
+    background: rgb(57, 51, 65);
+    margin-top: 50vh;
+}
+.first-one{
+    height: 10vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    color: white;
+}
